@@ -73,4 +73,6 @@ Modeling with Python:
 
 08 Time Series with weekday arr dep delays (Categorical).py This code was used to conduct time series analysis with weekday arrival and departure delays with addition of Categorical analysis using python.
 
-Also, attached to this project will be a pdf file called atash.pdf that will contain the report.
+Also, attached to this project will be a pdf file called atash.pdf that will contain the report. Following the report can also help to recreate the project.
+
+Feel free to see how other models such as linear regression, logistic regression, and decision trees can be applied to the flight delays to make a prediction of delay outlook for the given day.  Of course, there can be different parameters that can be applied to these models that can potentially help to provide better accuracy.  As well as the addition of potentially other important variables that can help to determine the flight delay such as weather, maintenance, cargo, and bird strike.
