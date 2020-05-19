@@ -1,11 +1,11 @@
-Welcome to the CATSR-Flight-Prediction-BTS wiki!
+# Welcome to the CATSR-Flight-Prediction-BTS wiki!
 
-Team ATASH: Alexander Aguilar, Tan Yiyou, Amber Jabeen, Sohrab Mamdoohi, Hossein Fotouhi
+**Team ATASH:** Alexander Aguilar, Tan Yiyou, Amber Jabeen, Sohrab Mamdoohi, Hossein Fotouhi
 
-Original data set for project: Bureau of Transportation Statistics
-Link to data set: https://www.bts.gov/topics/airlines-and-airports-0  
+_Original data set for project:_ Bureau of Transportation Statistics
+_Link to data set:_ https://www.bts.gov/topics/airlines-and-airports-0  
 
-Abstract
+**Abstract**
 The National Airspace System (NAS) accommodates over 30 thousand flights per day.
 Each aircraft performs between 4 and 12 flights per day. The aircraft accumulate arrival
 delays as the day progresses due to waiting for other flights to depart from arrival gates,
@@ -29,3 +29,40 @@ with RMSE = 28.5 e03. Classification methods Support Vector Machine (SVM), Rando
 Forest (RF), and Long Short-Term Memory neural networks (LSTM) method yielded
 accuracy of 0.772. 0.734, and 0.780, respectively. The details of the methods and
 limitations of each method are described in the report.
+
+
+**List of code scripts and descriptions: **
+
+00 Merge Data.py
+*This code shows how the data set was merged using python.
+
+01 Clean Data new.py
+* This code shows how the data was cleaned and prepared for analysis using python.
+
+02 Visualize Cleaned Data.py
+* This code was used for creating visualizations to see cleaned data using python.
+
+06 Time Series with weekday arr dep delays.py
+* This code was used to do a time series analysis looking the arrival and departure delays using python.
+
+07 Kmean Clustering.py
+* This code was used to perform Kmeans clustering analysis using python.
+
+08 Time Series with weekday arr dep delays (Categorical).py
+* This code was used to conduct time series analysis with weekday arrival and departure delays with addition of Categorical analysis using python.
+
+Data_Prepared_for_Modeling.R
+* This code is for the data that was prepared for analysis in R.
+
+Mapping.R
+* This code was used for the data mapping done in R. 
+
+Plots.R
+* This code is for the plots that were created in R as part of the analysis. 
+
+ATASH(SVM, NN, RF).R
+* This is the code for the SVM, NN, RF analysis methods in R.
+
+
+
+ 
