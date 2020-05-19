@@ -32,9 +32,9 @@ accuracy of 0.772. 0.734, and 0.780, respectively. The details of the methods an
 limitations of each method are described in the report.
 
 
-**List of code scripts and descriptions: **
+****List of code scripts and descriptions: ****
 
-00 Merge Data.py
+00 Merge Data.py 
 *This code shows how the data set was merged using python.
 
 01 Clean Data new.py
